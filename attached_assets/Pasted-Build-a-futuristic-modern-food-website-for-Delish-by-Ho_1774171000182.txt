@@ -1,0 +1,213 @@
+Build a futuristic, modern food website for 
+"Delish by Home's Kitchen" - a popular chaat 
+and veg combos restaurant in Attapur, Hyderabad.
+
+DESIGN STYLE - VERY IMPORTANT:
+- Dark background — pure black or very dark gray
+- Neon accent colors — bright green (#00ff88) 
+  and electric orange (#ff6b00)
+- Glassmorphism cards — frosted glass effect 
+  with subtle borders
+- Floating elements with glow effects
+- Smooth scroll animations — elements fade 
+  and slide in as you scroll
+- Futuristic fonts — something bold and modern
+- NOT luxury, NOT traditional — think 
+  Zomato meets cyberpunk
+- Subtle grid lines or dot pattern in background
+- Neon glow on buttons and headings
+- Mobile perfect
+
+SECTION 1 - HERO:
+Full dark screen hero
+Background: Pure black with subtle 
+green neon grid pattern
+
+Floating badge at top: 
+"⭐ 4.2 Rated | 3800+ Happy Customers"
+
+Big bold headline with neon glow effect:
+"DELISH"
+Subtitle: "by Home's Kitchen"
+Below: "Hyderabad's Most Loved 
+Chaat & Veg Combos"
+
+Two glowing buttons:
+- "Order Now" (neon green glow) 
+  → https://wa.me/918977006852
+- "View Menu" (orange glow) 
+  → scrolls to menu
+
+Floating food images on the right side 
+with glow effect using:
+https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600
+
+SECTION 2 - STATS BAR:
+Dark glassmorphism bar with 4 glowing stats:
+- 🔥 4.2★ Rating
+- 😊 3800+ Customers  
+- 📍 2 Outlets
+- ⚡ 30 Min Delivery
+
+SECTION 3 - MENU:
+Heading with neon glow: "OUR MENU"
+Subheading: "Fresh. Delish. Always."
+
+Glassmorphism category pills at top:
+All | Chaat | Combos | Breakfast | 
+North Indian | South Indian | Chinese | Sweets
+
+CHAAT:
+Samosa Ragda Chaat - ₹60
+Photo: https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400
+Description: Crispy samosa topped with 
+ragda, chutneys and sev
+
+Chatpata Aloo Matar Samosa - ₹20
+Photo: https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400
+Description: Classic chatpata samosa 
+with meethi chutney
+
+Khasta Kachori - ₹30
+Photo: https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400
+Description: Crispy kachori with 
+spicy filling and chutney
+
+Dabeli - ₹40
+Photo: https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400
+Description: Mumbai style dabeli with 
+sweet and spicy filling
+
+Dhokla - ₹40
+Photo: https://images.unsplash.com/photo-1544025162-d76694265947?w=400
+Description: Soft steamed dhokla with 
+green chutney
+
+BREAKFAST:
+Aloo Paratha - ₹100
+Photo: https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400
+Description: Stuffed paratha served 
+with curd and pickle
+
+Chola Batura - ₹80
+Photo: https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400
+Description: Fluffy batura with 
+spicy chole gravy
+
+Vada Pav - ₹30
+Photo: https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400
+Description: Mumbai style vada pav 
+with green and red chutney
+
+COMBOS:
+Jeera Rice + Dal Tadka - ₹120
+Photo: https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400
+Description: Fragrant jeera rice with 
+smooth comforting dal tadka
+
+Chinese Combo - ₹150
+Photo: https://images.unsplash.com/photo-1525755662778-989d0524087e?w=400
+Description: Fried rice or noodles 
+with Manchurian gravy
+
+SWEETS:
+Moong Dal Halwa (100gms) - ₹60
+Photo: https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400
+Description: Rich and aromatic moong 
+dal halwa made fresh daily
+
+Gulab Jamun (1 piece) - ₹20
+Photo: https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400
+Description: Soft melt-in-mouth gulab 
+jamun in sugar syrup
+
+SECTION 4 - HOW TO ORDER:
+Heading: "Order in 3 Simple Steps"
+3 glowing step cards with neon icons:
+
+Step 1: "Browse Menu" 
+— Pick your favourite items
+
+Step 2: "WhatsApp Us"
+— Send your order on WhatsApp
+
+Step 3: "Get Delivered"
+— Fresh food at your door in 30 mins
+
+Big neon green WhatsApp button:
+"Order Now on WhatsApp →"
+linking to https://wa.me/918977006852
+
+SECTION 5 - GALLERY:
+Heading: "Fresh Every Day 🔥"
+Masonry grid with neon border hover effects:
+https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600
+https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=600
+https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600
+https://images.unsplash.com/photo-1544025162-d76694265947?w=600
+https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=600
+https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600
+
+SECTION 6 - REVIEWS:
+Heading: "What Hyderabad Says"
+Glassmorphism review cards with star ratings:
+
+Review 1:
+"Amazing homestyle food! The chaat 
+is absolutely delicious and the 
+portions are very generous!"
+— Priya R. ⭐⭐⭐⭐⭐
+
+Review 2:
+"Best veg combos in Attapur! 
+Affordable prices and super 
+fast delivery. Love it!"
+— Rahul M. ⭐⭐⭐⭐⭐
+
+Review 3:
+"The aloo paratha tastes exactly 
+like home food. My go-to breakfast 
+spot in Hyderabad!"
+— Sneha K. ⭐⭐⭐⭐
+
+SECTION 7 - OUTLETS:
+Heading: "Find Us"
+2 glassmorphism location cards:
+
+Outlet 1 — Attapur:
+📍 Laxmi Nagar Colony, Ambience Fort,
+Radha Krishna Nagar, Attapur, Hyderabad
+📞 +91 89770 06852
+⏰ 12:30 PM - 10:00 PM
+WhatsApp Order button
+
+Outlet 2 — Madhapur:
+📍 Madhapur, Hyderabad
+⏰ 12:30 PM - 10:00 PM
+WhatsApp Order button
+
+SECTION 8 - FOOTER:
+Dark footer with neon green logo text
+"Delish by Home's Kitchen"
+"Hyderabad's Most Loved Chaat & Combos"
+Instagram: @homeskitchen.hyd
+Phone: +91 89770 06852
+© 2025 Delish by Home's Kitchen
+
+CRITICAL DESIGN RULES:
+- Pure black background throughout
+- Neon green (#00ff88) for primary accents
+- Electric orange (#ff6b00) for secondary accents
+- ALL cards must have glassmorphism effect:
+  background: rgba(255,255,255,0.05)
+  border: 1px solid rgba(255,255,255,0.1)
+  backdrop-filter: blur(10px)
+  border-radius: 16px
+- Buttons must have neon glow box-shadow
+- Headings must have subtle neon text-glow
+- Background must have subtle dot grid pattern
+- Scroll animations — fade up on every section
+- Menu cards hover effect — neon border glow
+- Mobile responsive — looks amazing on phone
+- All food images must load correctly
+- Fast and smooth performance

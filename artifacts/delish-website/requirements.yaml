@@ -1,0 +1,12 @@
+packages:
+  "framer-motion": "For high-end scroll-reveal animations and floating effects"
+  "lucide-react": "For beautiful consistent iconography"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For elegant tailwind class resolution"
+
+images: []
+
+notes:
+  - "Single-page static restaurant website for Delish by Home's Kitchen"
+  - "No backend or API dependencies; all data is hardcoded for the frontend"
+  - "Using a custom dark cyberpunk neon aesthetic with heavy glassmorphism and glowing elements"
